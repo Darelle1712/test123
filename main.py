@@ -1,2 +1,1 @@
-fdghfdhgfghfgh
-
+print("Hello")
